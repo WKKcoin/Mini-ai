@@ -20,7 +20,7 @@ jobs:
           channel: stable
 
       - name: Create Flutter project files
-        run: flutter create . --platforms android
+        run: flutter create . --project-name mini_ai --platforms android
 
       - name: Get packages
         run: flutter pub get
